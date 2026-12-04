@@ -12,7 +12,7 @@
 
 
 ```file-history
-~/Code/asciimath/negative-energy-generator$ find . -path "./.venv" -prune -o -type f -regex '.*\.\(ps1\|py\|sh\|ndjson\|json\|md\|yml\|toml\|h5\|ini\)$' -print | while read file; do stat -c '%Y %n' "$file"; done | sort -nr | while read timestamp file; do echo "$(date -d @$timestamp '+%Y-%m-%d %H:%M:%S') $file"; done | head -n 40
+<workspace>/negative-energy-generator$ find . -path "./.venv" -prune -o -type f -regex '.*\.\(ps1\|py\|sh\|ndjson\|json\|md\|yml\|toml\|h5\|ini\)$' -print | while read file; do stat -c '%Y %n' "$file"; done | sort -nr | while read timestamp file; do echo "$(date -d @$timestamp '+%Y-%m-%d %H:%M:%S') $file"; done | head -n 40
 # LATEST-FILES-LIST-BEGIN
 2025-08-04 14:43:56 ./tests/test_dark_fluid_warp_drive_uq.py
 2025-08-04 14:43:56 ./tests/test_alcubierre_fluid.py
@@ -56,7 +56,7 @@
 2025-08-03 18:34:04 ./tests/test_dynamic_evolution_accuracy.py
 # LATEST-FILES-LIST-END
 
-~/Code/asciimath/negative-energy-generator$ ls .. -lt | awk '{print $1, $2, $5, $6, $7, $8, $9}'
+<workspace>/negative-energy-generator$ ls .. -lt | awk '{print $1, $2, $5, $6, $7, $8, $9}'
 # REPO-LIST-BEGIN
 total 252     
 drwxrwxrwx 18 4096 Aug 4 08:15 energy
@@ -116,20 +116,20 @@ drwxrwxrwx 7 4096 Jul 31 19:25 artificial-gravity-field-generator
 ````
 
 ```test-history
-(base) ~/Code/asciimath/negative-energy-generator$ source .venv/bin/activate
-(.venv) ~/Code/asciimath/negative-energy-generator$ python -m pytest --maxfail=1
+(base) <workspace>/negative-energy-generator$ source .venv/bin/activate
+(.venv) <workspace>/negative-energy-generator$ python -m pytest --maxfail=1
 # PYTEST-RESULTS-BEGIN
 ============================= test session starts ==============================
-platform linux -- Python 3.13.2, pytest-8.4.1, pluggy-1.6.0 -- /home/echo_/Code/asciimath/negative-energy-generator/.venv/bin/python
+platform linux -- Python 3.13.2, pytest-8.4.1, pluggy-1.6.0 -- <workspace>/negative-energy-generator/.venv/bin/python
 cachedir: .pytest_cache
-rootdir: /home/echo_/Code/asciimath/negative-energy-generator
+rootdir: <workspace>/negative-energy-generator
 configfile: pytest.ini
 testpaths: tests
 collecting ... collected 0 items / 1 error
 
 ==================================== ERRORS ====================================
 _______________ ERROR collecting tests/test_alcubierre_fluid.py ________________
-ImportError while importing test module '/home/echo_/Code/asciimath/negative-energy-generator/tests/test_alcubierre_fluid.py'.
+ImportError while importing test module '<workspace>/negative-energy-generator/tests/test_alcubierre_fluid.py'.
 Hint: make sure your test modules/packages have valid Python names.
 Traceback:
 ../../../miniconda3/lib/python3.13/importlib/__init__.py:88: in import_module
@@ -137,14 +137,14 @@ Traceback:
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 tests/test_alcubierre_fluid.py:2: in <module>
     from simulation.dark_fluid import generate_alcubierre_fluid
-E   ImportError: cannot import name 'generate_alcubierre_fluid' from 'simulation.dark_fluid' (/home/echo_/Code/asciimath/negative-energy-generator/src/simulation/dark_fluid.py)
+E   ImportError: cannot import name 'generate_alcubierre_fluid' from 'simulation.dark_fluid' (<workspace>/negative-energy-generator/src/simulation/dark_fluid.py)
 =========================== short test summary info ============================
 ERROR tests/test_alcubierre_fluid.py
 !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
 =============================== 1 error in 1.13s ===============================
 # PYTEST-RESULTS-END
 # Never skip a test if an import isn't available. Those tests should fail and the import should be fixed. 
-~/Code/asciimath$ grep -r "importerskip" --include="*.py" . | wc -l
+<workspace>$ grep -r "importerskip" --include="*.py" . | wc -l
 # IMPORTERSKIP-RESULTS-BEGIN
 0
 # IMPORTERSKIP-RESULTS-END
