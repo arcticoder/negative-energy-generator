@@ -54,7 +54,6 @@ pytest
 
 ## Related repositories
 
-- [energy](https://github.com/arcticoder/energy): Meta-repo for the arcticoder research set.
 - [casimir-anti-stiction-metasurface-coatings](https://github.com/arcticoder/casimir-anti-stiction-metasurface-coatings): Casimir-related coating simulations.
 - [lorentz-violation-pipeline](https://github.com/arcticoder/lorentz-violation-pipeline): Lorentz-violation analysis.
 
